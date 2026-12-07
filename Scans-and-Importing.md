@@ -1,5 +1,3 @@
-# Scans and importing
-
 How to get your scans into Film Log, how they're matched to frames, and what Film Log keeps.
 
 **On this page:** [Before you start](#before-you-start) · [Importing on a phone](#importing-on-a-phone) · [Importing on a computer](#importing-on-a-computer) · [How scans are matched to frames](#how-scans-are-matched-to-frames) · [What Film Log keeps](#what-film-log-keeps) · [When an upload fails](#when-an-upload-fails) · [Shrinking old scans](#shrinking-old-scans)
