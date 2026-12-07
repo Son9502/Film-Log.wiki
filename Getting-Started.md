@@ -1,5 +1,3 @@
-# Getting started
-
 Your first roll in Film Log, from the box to the archive. It takes a few minutes to set up, then a tap or two per frame while you shoot.
 
 **Just looking?** Settings → Help & Feedback → **Try a sample roll** adds a finished roll of HP5 with frames, ratings and development to explore. It stays on your device and you can remove it at any time.
